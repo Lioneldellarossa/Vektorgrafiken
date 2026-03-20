@@ -1,0 +1,2 @@
+# Vektorgrafiken
+SVG
